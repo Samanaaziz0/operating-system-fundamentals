@@ -232,16 +232,13 @@ The four terminal screenshots in `figures/` (Tasks 1, 2, 3, and 5 and 6) are **i
 
 ```text
 Operating-Systems-Lab/
-├── README.md                          # this file
-├── main.tex                           # complete LaTeX source (single file)
-├── .gitignore                         # ignores LaTeX build artefacts
-├── figures/
-│   ├── task1.png                      # Task 1 simulated terminal
-│   ├── task2.png                      # Task 2 simulated terminal
-│   ├── task3.png                      # Task 3 simulated terminal
-│   └── task5-6.png                    # Tasks 5 and 6 simulated terminal
-└── output/
-    └── operating-systems-lab.pdf      # compiled document
+├── README.md                      # this file
+├── task1.png                      # Task 1 simulated terminal
+├── task2.png                      # Task 2 simulated terminal
+├── task3.png                      # Task 3 simulated terminal
+│── task5-6.png                    # Tasks 5 and 6 simulated terminal
+
+    
 ```
 
 ---
