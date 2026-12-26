@@ -2,7 +2,6 @@
 
 A technical reference covering everyday Linux administration, hand-solved CPU scheduling problems (FCFS and non-preemptive SJF), storage inspection, process priority control, and a 30-question operating-systems concept review. The reference is typeset in LaTeX (black and white, pdfLaTeX, Overleaf-ready) and ships with a compiled PDF.
 
-> **Read the PDF:** [`output/operating-systems-lab.pdf`](output/operating-systems-lab.pdf) (21 pages)
 
 ---
 
